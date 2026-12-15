@@ -1,0 +1,16 @@
+{
+  "name": "Getij",
+  "short_name": "Getij",
+  "description": "Je cyclus bijhouden, met zorg voor jezelf en je partner.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f1e9",
+  "theme_color": "#f8f1e9",
+  "lang": "nl",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
